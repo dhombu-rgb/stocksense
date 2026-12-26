@@ -1,0 +1,22 @@
+{
+  "appId": "com.stocksense.app",
+  "appName": "StockSense",
+  "webDir": "dist",
+  "backgroundColor": "#0B192C",
+  "server": {
+    "url": "https://stocksense-hq.vercel.app",
+    "cleartext": false,
+    "allowNavigation": [
+      "stocksense-hq.vercel.app",
+      "stocksense-eight-phi.vercel.app"
+    ]
+  },
+  "android": {
+    "backgroundColor": "#0B192C",
+    "allowMixedContent": false
+  },
+  "ios": {
+    "backgroundColor": "#0B192C",
+    "contentInset": "automatic"
+  }
+}

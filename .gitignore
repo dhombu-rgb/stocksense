@@ -1,0 +1,37 @@
+# Vercel local link metadata
+.vercel/
+
+# Dependencies
+node_modules/
+
+# Production build output
+dist/
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & temp files
+server/data/*.db
+server/data/*.db-journal
+server/data/*.db-wal
+server/data/*.db-shm
+server/data/*.tmp
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+
+# Native mobile build artifacts
+android/.gradle/
+android/app/build/
+android/build/
+android/local.properties
+android/captures/
+ios/App/build/
+ios/App/Pods/
+ios/App/DerivedData/
+ios/App/CapApp-SPM/symlinks/
